@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.blog-card{
+    border: 1px solid black;
+    padding: 15px;
+    margin: 15px;
+}
+#first-card{
+    background-color: coral;
+}
+#second-card{
+    background-color: cornflowerblue;
+}
+#third-card{
+    background-color: darkgoldenrod;
+}
+h1:hover{
+    color: darkred;
+}
+a{
+    border: 1px solid black;
+    padding: 2px;
+    color: white;
+    background-color: grey;
+    border-radius: 2px;
+    
+}
+p{
+  padding: 3px;  
+}
+h3{
+    padding: 3px;
+}
+.blog-date{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 2px;
+    font-size: 15px;
+    background-color: navy;
+}
+.blog-cards #first-card .card-header{
+    background-image: url('https://plus.unsplash.com/premium_photo-1678565879444-f87c8bd9f241?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZnJvbnRlbmQlMjBkZXZlbG9wbWVudHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 200px;
+}
+.blog-cards #second-card .card-header{
+    background-image: url('https://plus.unsplash.com/premium_photo-1678565999588-08fdd0b1410b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YmFja2VuZCUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 200px;
+}
+.blog-cards #third-card .card-header{
+    background-image: url('https://plus.unsplash.com/premium_photo-1720287601920-ee8c503af775?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c29mdHdhcmUlMjBkZXZlbG9wbWVudHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;   
+    height: 200px;
+}
+.blog-card{
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.8);
+}
